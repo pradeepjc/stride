@@ -70,7 +70,7 @@ goals/current
 ### 1. Install
 
 ```bash
-git clone <this repo>
+git clone https://github.com/pradeepjc/stride.git
 cd stride
 npm install
 ```
