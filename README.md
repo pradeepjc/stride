@@ -1,8 +1,6 @@
 # Stride 🏃
 
-**Stride** is a simple activity log for staying active. Draw the route of a walk or run on a map, save it, and track your progress toward a weekly distance goal. When an activity takes you past your goal, Stride sends you a notification.
-
-Class project for ACS-5413 (mobile app development), built with React Native and Expo. There is no login.
+**Stride** is a simple activity log for staying active. Draw the route of a walk or run on a map, save it, and track your progress toward a weekly distance goal. When an activity takes you past your goal, Stride sends you a notification, built with React Native and Expo. There is no login.
 
 ## Features
 
